@@ -1,3 +1,5 @@
+## [1.12.38](https://github.com/RouHim/sensor-core/compare/1.12.37...1.12.38) (2026-12-16)
+
 ## [1.12.37](https://github.com/RouHim/sensor-core/compare/1.12.36...1.12.37) (2026-11-07)
 
 ## [1.12.36](https://github.com/RouHim/sensor-core/compare/1.12.35...1.12.36) (2026-10-28)
